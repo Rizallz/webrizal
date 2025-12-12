@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal Tangerang - Budaya & Gaya Hidup</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="modeToggle" class="theme-toggle">
+    <div class="toggle-circle">
+      <i class="fas fa-sun"></i>
+      <i class="fas fa-moon"></i>
+    </div>
+  </div>
+  
+
+  <header>
+    <div class="logo">
+      <img src="images/logoweb.jpg" alt="Logo Tangerang">
+      <h1>Portal Tangerang</h1>
+    </div>
+    <nav>
+      <a href="#beranda">Beranda</a>
+      <a href="#headline">Headline</a>
+      <a href="#kategori">Kategori</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION BARU -->
+<section class="hero-modern">
+  <div class="hero-bg"></div>
+
+  <div class="hero-inner">
+   
+
+    <h1>Seputar Kota Tangerang</h1>
+    <p>Informasi | Wisata | Kuliner | Komunitas</p>
+  </div>
+</section>
+
+
+
+<section id="headline" class="headline-modern">
+  <div class="headline-text">
+    <h3>Seputar Tangerang - Berita, Budaya & Gaya Hidup</h3>
+    <p>Temukan update terbaru seputar teknologi, gaya hidup, budaya, dan perkembangan kota Tangerang dalam satu tempat.</p>
+    <a href="#kategori" class="headline-btn">Jelajahi Sekarang</a>
+  </div>
+
+  <div class="headline-img">
+    <img src="images/kota.jpg" alt="Tangerang Modern">
+  </div>
+</section>
+
+
+  <section id="kategori" class="kategori">
+    <h2>Kategori Populer</h2>
+
+    <div class="grid">
+
+      <div class="card" onclick="showPopup('teknologi')">
+        <img src="images/teknologi.jpg" alt="Teknologi Tangerang">
+        <h4>Teknologi</h4>
+        <p>Inovasi digital dan perkembangan startup lokal di Tangerang yang mulai tumbuh pesat.</p>
+      </div>
+
+      <div class="card" onclick="showPopup('gayahidup')">
+        <img src="images/gaya hidup.jpg" alt="Gaya Hidup Tangerang">
+        <h4>Gaya Hidup</h4>
+        <p>Gaya hidup masyarakat urban Tangerang dengan sentuhan modern dan lokal.</p>
+      </div>
+
+      <div class="card" onclick="showPopup('opini')">
+        <img src="images/opini.jpg" alt="Opini">
+        <h4>Opini</h4>
+        <p>Suara masyarakat tentang perubahan budaya dan sosial di kota Tangerang.</p>
+      </div>
+
+      <div class="card" onclick="showPopup('budaya')">
+        <img src="images/budaya indonesia.jpg" alt="Budaya Tangerang">
+        <h4>Budaya</h4>
+        <p>Kesenian lokal, tradisi Betawi, dan warisan kuliner khas Tangerang.</p>
+      </div>
+
+      <div class="card" onclick="showPopup('politik')">
+        <img src="images/politik.jpg" alt="Politik">
+        <h4>Politik</h4>
+        <p>Update dinamika politik dan kebijakan pemerintah daerah Tangerang.</p>
+      </div>
+
+      <div class="card" onclick="showPopup('kriminal')">
+        <img src="images/kriminal.jpg" alt="Kriminal">
+        <h4>Kriminal</h4>
+        <p>Peristiwa kriminal terkini di wilayah Tangerang dan sekitarnya.</p>
+      </div>
+
+      <div class="card" onclick="showPopup('ekonomi')">
+        <img src="images/ekonomi.jpg" alt="Ekonomi">
+        <h4>Ekonomi</h4>
+        <p>Perkembangan bisnis lokal, UMKM, dan dunia kerja di Tangerang.</p>
+      </div>
+
+      <div class="card" onclick="showPopup('olahraga')">
+        <img src="images/olahraga.jpg" alt="Olahraga">
+        <h4>Olahraga</h4>
+        <p>Komunitas olahraga, turnamen, dan prestasi atlet Tangerang.</p>
+      </div>
+
+      <div class="card" onclick="showPopup('pendidikan')">
+        <img src="images/pendidikan.jpg" alt="Pendidikan">
+        <h4>Pendidikan</h4>
+        <p>Berita sekolah, kampus, dan perkembangan dunia pendidikan.</p>
+      </div>
+
+      <div class="card" onclick="showPopup('kesehatan')">
+        <img src="images/kesehatan.jpg" alt="Kesehatan">
+        <h4>Kesehatan</h4>
+        <p>Informasi rumah sakit, layanan kesehatan, dan tips hidup sehat.</p>
+      </div>
+
+      <div class="card" onclick="showPopup('travel')">
+        <img src="images/travel.jpg" alt="Travel Tangerang">
+        <h4>Travel</h4>
+        <p>Tempat wisata tersembunyi dan destinasi populer Tangerang.</p>
+      </div>
+
+      <div class="card" onclick="showPopup('kuliner')">
+        <img src="images/kuliner.jpg" alt="Kuliner Tangerang">
+        <h4>Kuliner</h4>
+        <p>Review makanan, tempat makan viral, dan kuliner khas Tangerang.</p>
+      </div>
+
+      <div class="card" onclick="showPopup('komunitas')">
+        <img src="images/komunitas.jpg" alt="Komunitas">
+        <h4>Komunitas</h4>
+        <p>Kegiatan komunitas hobi dan sosial masyarakat Tangerang.</p>
+      </div>
+
+      <div class="card" onclick="showPopup('event')">
+        <img src="images/event.jpg" alt="Event">
+        <h4>Event</h4>
+        <p>Event terbaru mulai dari konser, festival, hingga acara kota.</p>
+      </div>
+
+      <div class="card" onclick="showPopup('cuaca')">
+        <img src="images/cuaca.jpg" alt="Cuaca">
+        <h4>Cuaca</h4>
+        <p>Prakiraan cuaca harian dan peringatan dini wilayah Tangerang.</p>
+      </div>
+
+      <div class="card" onclick="showPopup('transportasi')">
+        <img src="images/transportasi.jpg" alt="Transportasi">
+        <h4>Transportasi</h4>
+        <p>Info lalu lintas, transportasi umum, dan kondisi jalan.</p>
+      </div>
+
+      <div class="card" onclick="showPopup('properti')">
+        <img src="images/properti.jpg" alt="Properti">
+        <h4>Properti</h4>
+        <p>Perkembangan hunian, apartemen, dan area bisnis di Tangerang.</p>
+      </div>
+
+      <div class="card" onclick="showPopup('lingkungan')">
+        <img src="images/lingkungan.jpg" alt="Lingkungan">
+        <h4>Lingkungan</h4>
+        <p>Isu lingkungan, kebersihan kota, dan program penghijauan.</p>
+      </div>
+
+      <div class="card" onclick="showPopup('sejarah')">
+        <img src="images/sejarah.jpg" alt="Sejarah">
+        <h4>Sejarah</h4>
+        <p>Kisah sejarah Tangerang dan warisan budaya yang dilestarikan.</p>
+      </div>
+
+      <div class="card" onclick="showPopup('musik')">
+        <img src="images/musik.jpg" alt="Musik">
+        <h4>Musik</h4>
+        <p>Musisi lokal, panggung seni, dan perkembangan dunia musik.</p>
+      </div>
+
+      <div class="card" onclick="showPopup('film')">
+        <img src="images/film.jpg" alt="Film & Hiburan">
+        <h4>Film & Hiburan</h4>
+        <p>Review film, hiburan lokal, dan budaya pop.</p>
+      </div>
+
+      <!-- Otomotif -->
+<div class="card" onclick="showPopup('otomotif')">
+  <img src="images/otomotif.jpg" alt="Otomotif">
+  <h3>Otomotif</h3>
+  <p>Berita otomotif, komunitas motor, dan perkembangan kendaraan di Tangerang.</p>
+</div>
+
+<!-- Teknologi & Startup -->
+<div class="card" onclick="showPopup('startup')">
+  <img src="images/teknologi & startup.jpg" alt="Startup">
+  <h3>Teknologi & Startup</h3>
+  <p>Perkembangan startup dan teknologi digital di Tangerang.</p>
+</div>
+
+<!-- Fashion & Tren -->
+<div class="card" onclick="showPopup('fashion')">
+  <img src="images/fashion & tren.jpg" alt="Fashion">
+  <h3>Fashion & Tren</h3>
+  <p>Tren gaya hidup, fashion lokal, dan inspirasi anak muda.</p>
+</div>
+
+
+    </div>
+  </section>
+
+  <section id="kontak" class="kontak">
+    <h2>Hubungi Kami</h2>
+    <p>Email: portaltangerang@gmail.com | Instagram: @PortalTangerang</p>
+  </section>
+
+  <footer>
+    <p>© 2025 Portal Tangerang | Budaya & Gaya Hidup Lokal</p>
+  </footer>
+
+  <button id="toTop" onclick="scrollToTop()">↑</button>
+
+  <!-- Popup -->
+  <div class="popup" id="popup">
+    <div class="popup-content" id="popup-content">
+      <button class="close" onclick="closePopup()">Tutup</button>
+      <h3>Judul Berita</h3>
+      <p>Isi berita akan muncul di sini...</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
